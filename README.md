@@ -1,2 +1,2 @@
 # VReader-Loader
-Plays V.Reader folder extracts on your PC.
+Plays V.Reader titles on your PC (via .swf)
