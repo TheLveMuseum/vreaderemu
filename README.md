@@ -1,2 +1,2 @@
-# vreaderemu
-Plays V.Reader cartridges on your PC.
+# VReader-Loader
+Plays V.Reader folder extracts on your PC.
