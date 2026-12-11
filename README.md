@@ -1,2 +1,2 @@
 # vreaderemu
-V.Reader Emulator
+Plays V.Reader cartridges on your PC.
